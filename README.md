@@ -21,7 +21,7 @@
 
 | Technology | Purpose |
 |------------|---------|
-| **React 18** | UI Framework |
+| **React 19** | UI Framework |
 | **Vite** | Build Tool & Dev Server |
 | **React Context API** | Global State Management |
 | **CSS (Vanilla)** | Styling & Animations |

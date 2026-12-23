@@ -41,7 +41,7 @@ export const improveText = async (text, instruction) => {
 
     try {
         const response = await openai.chat.completions.create({
-            model: "gpt-3.5-turbo",
+            model: "gpt-4o-mini",
             messages: [
                 {
                     role: "system",
@@ -87,7 +87,7 @@ export const generateText = async (prompt, context = 'experience') => {
 
     try {
         const response = await openai.chat.completions.create({
-            model: "gpt-3.5-turbo",
+            model: "gpt-4o-mini",
             messages: [
                 { role: "system", content: systemPrompt },
                 { role: "user", content: `Keywords/Prompt: "${prompt}"\n\nReturn ONLY the generated text.` }
