@@ -88,7 +88,13 @@ Then open your browser and go to: `http://localhost:5173`
 
 ## Screenshots
 
-> *(Coming soon — add screenshots of the Landing Page, CV Editor, and exported PDF here)*
+### Home / Dashboard
+![Advanced CV & Resume Generator home](docs/landing.png)
+
+### CV Editor (live preview)
+![CV Editor with live preview](docs/editor.png)
+
+> All screenshots were captured from the running app (`npm run dev`).
 
 
 
